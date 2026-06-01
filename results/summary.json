@@ -1,0 +1,68 @@
+{
+  "unique_alphas_tested": 259,
+  "with_sharpe": 236,
+  "sharpe": {
+    "max": 2.1,
+    "median": 0.64,
+    "min": -1.66
+  },
+  "passed_all_wq_checks": 32,
+  "passed_selection_gate": 30,
+  "gate": "all_pass AND |sub_universe_sharpe| >= 1.0",
+  "check_pass_rates": {
+    "LOW_SHARPE": {
+      "PASS": 71,
+      "FAIL": 148,
+      "other": 0,
+      "pass_rate": 0.324
+    },
+    "LOW_FITNESS": {
+      "PASS": 46,
+      "FAIL": 173,
+      "other": 0,
+      "pass_rate": 0.21
+    },
+    "LOW_TURNOVER": {
+      "PASS": 219,
+      "FAIL": 0,
+      "other": 0,
+      "pass_rate": 1.0
+    },
+    "HIGH_TURNOVER": {
+      "PASS": 219,
+      "FAIL": 0,
+      "other": 0,
+      "pass_rate": 1.0
+    },
+    "CONCENTRATED_WEIGHT": {
+      "PASS": 159,
+      "FAIL": 60,
+      "other": 0,
+      "pass_rate": 0.726
+    },
+    "LOW_SUB_UNIVERSE_SHARPE": {
+      "PASS": 149,
+      "FAIL": 70,
+      "other": 0,
+      "pass_rate": 0.68
+    },
+    "SELF_CORRELATION": {
+      "PASS": 0,
+      "FAIL": 0,
+      "other": 219,
+      "pass_rate": 0.0
+    },
+    "MATCHES_COMPETITION": {
+      "PASS": 219,
+      "FAIL": 0,
+      "other": 0,
+      "pass_rate": 1.0
+    },
+    "UNITS": {
+      "PASS": 0,
+      "FAIL": 0,
+      "other": 24,
+      "pass_rate": 0.0
+    }
+  }
+}

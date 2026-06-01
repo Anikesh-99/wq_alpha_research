@@ -1,0 +1,31 @@
+name,sharpe,sub_sr,fitness,turnover,drawdown,returns
+C: Vol-weighted intraday rev 20d SUBIND d=4,2.1,1.88,3.05,0.1751,0.1471,0.37
+F: VWC2C-log + MultiIntra d=4,2.1,1.74,2.45,0.2566,0.1247,0.3483
+D: VWC2C × AnalystRev tilt SUBIND d=4,1.89,1.65,2.77,0.1656,0.1624,0.3551
+VWC2C-fix3: log(vol) weight d=4,1.88,1.61,2.74,0.1656,0.1749,0.3523
+D: Multi-lookback vol-intraday (5+20+60) SUBIND d=4,2.04,1.59,2.43,0.277,0.2165,0.3935
+I: VWC2C x SP tilt SUBIND d=4,1.83,1.57,2.61,0.169,0.177,0.3434
+Triple VWC2C+IntraM+C2CM d=4,1.93,1.54,2.1,0.2768,0.1385,0.3262
+G: Vol-accel + VWC2C combo SUBIND d=4,1.8,1.51,2.48,0.1713,0.1698,0.3264
+F: Multi-horizon intraday d=4,1.79,1.45,1.68,0.3026,0.1269,0.2661
+A: Friend formula SUBIND d=1,1.64,1.39,1.41,0.3132,0.0979,0.2312
+G: Vol-intraday + Vol-C2C combo SUBIND d=4,1.75,1.39,2.97,0.0879,0.278,0.3595
+B: Intraday5 x DolVol120 SUBIND d=1,1.79,1.38,1.15,0.6364,0.151,0.2604
+MultiIntra+MultiC2C d=4,1.74,1.36,1.68,0.3054,0.135,0.2851
+A: Vol-accel reversal TOP3000 SUBIND d=4,1.66,1.35,2.13,0.1762,0.1626,0.2897
+MultiIntra d=6,1.71,1.34,1.69,0.2552,0.131,0.2504
+VWC2C-fix1: ts_rank(vol) weight d=4,1.62,1.33,1.94,0.1705,0.1624,0.2451
+C: Original+SKEW 5-sig d=12,1.71,1.3,1.14,0.2315,0.0634,0.1032
+E: Log-vol weighted C-to-C 60d SUBIND d=4,1.65,1.29,2.7,0.0836,0.3215,0.3354
+F: Annual-baseline C-to-C rev 20d SUBIND d=4,1.48,1.27,1.93,0.1675,0.2122,0.2855
+MultiC2C d=4,1.65,1.25,1.59,0.303,0.1515,0.2797
+E: BMA trend-regime c2c/intraday d=4,1.43,1.16,1.54,0.1855,0.1625,0.216
+J: Multi-lookback C-to-C reversal SUBIND d=4,1.46,1.15,1.32,0.302,0.1504,0.2454
+B: 60d intraday reversal SUBIND d=4,1.36,1.14,1.79,0.1051,0.1531,0.2167
+BMA-E d=6,1.39,1.13,1.59,0.1584,0.1642,0.2063
+D: BMA three-way regime d=4,1.42,1.12,1.5,0.1946,0.1601,0.2182
+VWC2C-log win=30 d=4,1.47,1.12,2.28,0.1258,0.4304,0.3017
+B: VWC2C × PEAD tilt SUBIND d=4,1.39,1.12,1.72,0.1679,0.2052,0.2575
+E: Annual-baseline C-to-C rev 60d SUBIND d=4,1.41,1.12,2.13,0.0848,0.3352,0.2864
+E: Intraday+Gap combined SUBIND d=1,1.38,1.09,1.17,0.3048,0.1703,0.2191
+A-10d: Intraday10 x DolVol60 SUBIND d=1,1.45,1.06,1.0,0.4494,0.1454,0.2139
